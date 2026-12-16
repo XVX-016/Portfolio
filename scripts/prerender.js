@@ -81,6 +81,19 @@ const routes = [
     `,
   },
   {
+    path: "/blog/safe-multi-objective-rl-cloud-autoscaling",
+    title: "Safe Multi-Objective Reinforcement Learning for Adaptive Cloud Autoscaling | Tanmmay Kanhaiya",
+    description: "A controlled simulation study comparing DQN and PPO reinforcement learning agents against six tuned autoscaler-style baselines.",
+    canonical: "https://tanmmay.me/blog/safe-multi-objective-rl-cloud-autoscaling",
+    changefreq: "monthly",
+    priority: "0.8",
+    bodySnippet: `
+      <h1>Safe Multi-Objective Reinforcement Learning for Adaptive Cloud Autoscaling</h1>
+      <p>By Tanmmay Kanhaiya, VIT-AP University</p>
+      <p>A controlled simulation study comparing reinforcement learning agents against tuned autoscaler-style baselines.</p>
+    `,
+  },
+  {
     path: "/blog/vllm-high-throughput-inference",
     title: "High-Throughput LLM Inference: Understanding vLLM and PagedAttention | Tanmmay Kanhaiya",
     description: "Dissecting how vLLM revolutionizes large language model serving through PagedAttention, non-contiguous KV-cache management, and continuous batching.",
